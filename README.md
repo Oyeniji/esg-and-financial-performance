@@ -46,20 +46,57 @@ KEY PERFORMANCE INDICATORS
 * Average Growth Rate - 4.38%
 
 ##  🧹DATA CLEANING
-![Customer Churn Raw dataset](https://github.com/Oyeniji/customer-churn-analysis/blob/main/Databel%20Customer-raw%20dataset.png)
+![ESG and Financial performance Raw dataset](https://github.com/Oyeniji/esg-and-financial-performance/blob/main/ESG%20and%20Financial%20Performance-raw%20dataset.png)
 
 > Click the image above to see a preview of the raw dataset.
 
 ##  ⚙️DATA PREPROCESSING
-![Customer Churn Clean dataset](https://github.com/Oyeniji/customer-churn-analysis/blob/main/Databel%20Customer-clean%20dataset.png)
+![ESG and Financial performance Clean dataset](https://github.com/Oyeniji/esg-and-financial-performance/blob/main/ESG%20and%20Financial%20Performance-%20clean%20dataset.png)
 
 > Click the image above to see a preview of the cleaned dataset.
 
 ##  DATA ANALYSIS
-![Customer Churn Pivot table](https://github.com/Oyeniji/customer-churn-analysis/blob/main/Databel%20Pivot%20table.png)
+![ESG and Financial performance Pivot table](https://github.com/Oyeniji/esg-and-financial-performance/blob/main/ESG%20%20and%20Financial%20Performance%20pivot%20table.png)
 
 > Click the image above to see a preview of the pivot table.
 
 ##  📊DASHBOARD
-![Customer Churn Dashboard](https://github.com/Oyeniji/customer-churn-analysis/blob/main/Databel%20Analysis%20Dashboard.png)
-> Click the image above to see a preview of the final dashboard.
+![ESG and Financial performance Dashboard](https://github.com/Oyeniji/esg-and-financial-performance/blob/main/ESG%20and%20Financial%20performance%20Dashboard.png)
+
+> Click the image above to see a preview of the final dashboard. preview of the final dashboard.
+
+## 🔍 KEY FINDINGS
+* **Technology dominates profit:** $26,182.18M — far ahead of Energy ($1,855.97M), Finance ($1,806.22M) and Healthcare ($1,379.79M). The lowest: Transportation ($167.55K), Retail ($210.26K), Utilities ($434.22K).
+* **Revenue is geographically concentrated:** Latin America = $130.82M of $209.99M, vs Africa at $8.60M.
+* **ESG ≠ profit:** correlations of **0.018** (Social), **0.015** (Environment) and **−0.006** (Governance) — effectively zero.
+* **Profit is volatile, not trending:** a 2021 spike to $22.5M followed by a crash to $788.34K in 2022; 2025 forecast $870.76K.
+* **Energy is the worst polluter by far:** 9.52B tonnes — 6× Utilities (1.52B) — while ranking only second in profit. Energy carries a disproportionate environmental cost for its financial return compared with Technology.
+* **Top ESG performers** (Company_709 at 1483.3, Company_813 at 1451.5, Company_211 at 1360.7) sit far above the dataset average of 55.30
+
+## Recommendations
+
+* **Prioritise Technology** — best financial return with far lower pollution than Energy.
+* **Interrogate Energy's environmental cost** — demand emissions reduction plans before further investment.
+* **Reduce geographic concentration risk** — grow Oceania, North America and Africa.
+* **Investigate the 2021 profit anomaly** — don't budget on a repeat of it.
+* **Benchmark top ESG performers internally** — study Company_709, Company_813, Company_211.
+* **Fix margin efficiency in weak sectors** — Manufacturing, Utilities, Retail, Transportation.
+
+## Assumptions
+
+* No units or currency stated in the source. Assumed: Revenue and MarketCap in **millions USD**; Carbon in **tCO₂e**; Water in **m³**; Energy in **MWh**.
+* Company names are anonymised placeholders — findings are practice insights, not claims about real companies.
+* Blanks were set to 0 and flagged; averages including filled zeros are biased downward.
+* The first-year (2015) `GrowthRate` is structurally blank — not real 0% growth.
+
+## Limitations
+* No units/currency stated — all money and environmental comparisons rest on the assumptions above.
+* Anonymised names — nothing here describes a real firm.
+* 0-fill understates averages (see `Filled_Zero_Flag`).
+* 2015 `GrowthRate` structurally blank.
+* ESG scores cluster at the ceiling (many at exactly 100) — may hide real differences.
+* **Correlation is not causation** — even a strong correlation would not prove ESG causes profit.
+
+### 📫 Connect with me:
+*   **Email:** barakatooyeniji@gmail.com
+
