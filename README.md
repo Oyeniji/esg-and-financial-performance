@@ -2,11 +2,13 @@
 
 ## 📑TABLE OF CONTENT
 *   ![ESG-and-financial-performance OVERVIEW](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#esg-and-financial-performance-overview)
-*   ![DATA SOURCE](https://github.com/Oyeniji/customer-churn-analysis#datasource)
-*   ![TOOLS](https://github.com/Oyeniji/customer-churn-analysis#%EF%B8%8Ftools)
-*   ![OBJECTIVES & KEY PERFORMANCE INDICATORS](https://github.com/Oyeniji/customer-churn-analysis#objectives--key-performance-indicators)
-*   ![DATA CLEANING](https://github.com/Oyeniji/customer-churn-analysis#data-cleaning)
-*   ![DATA PREPROCESSING](https://github.com/Oyeniji/customer-churn-analysis#%EF%B8%8Fdata-preprocessing)
+*   ![DATA SOURCE](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#datasource)
+*   ![TOOLS](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#%EF%B8%8Ftools)
+*   ![OBJECTIVES & KEY PERFORMANCE INDICATORS](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#objectives--key-performance-indicators)
+*   ![DATA CLEANING](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#data-cleaning)
+*   ![DATA PREPROCESSING](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#%EF%B8%8Fdata-preprocessing)
+*   ![Data Cleaning log](
+*   ![Key Questions](
 *   ![DATA ANALYSIS](https://github.com/Oyeniji/customer-churn-analysis#data-analysis)
 *   ![DASHBOARD](https://github.com/Oyeniji/customer-churn-analysis#dashboard)
 *   ![KEY INSIGHTS UNCOVERED](https://github.com/Oyeniji/customer-churn-analysis#-key-insights-uncovered)
@@ -15,7 +17,6 @@
 * [Key Questions](#key-questions)
 * [Workbook Structure](#workbook-structure)
 * [How to Use the Dashboard](#how-to-use-the-dashboard)
-* [Data Cleaning Summary](#data-cleaning-summary)
 * [Key Findings](#key-findings)
 * [Recommendations](#recommendations)
 * [Assumptions](#assumptions)
@@ -56,7 +57,8 @@ KEY PERFORMANCE INDICATORS
 > Click the image above to see a preview of the cleaned dataset.
 
 ## DATA CLEANING LOG
-![ESG and Financial performance Cleaning log]
+![ESG and Financial performance Cleaning log](
+
 ##  DATA ANALYSIS
 ![ESG and Financial performance Pivot table](https://github.com/Oyeniji/esg-and-financial-performance/blob/main/ESG%20%20and%20Financial%20Performance%20pivot%20table.png)
 
