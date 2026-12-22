@@ -14,12 +14,11 @@
 *   ![KEY FINDINGS](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#-key-findings)
 *   ![RECOMMENDATIONS](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#recommendations)
 *   ![ASSUMPTIONS](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#assumptions)
-*   ![LIMITATIONS](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#limitations)
   
 ##  ESG-and-financial-performance OVERVIEW
 An Excel capstone project analysing 1,000 anonymised companies over 11 years (2015–2025) to test whether ESG performance predicts financial performance, and what a sustainability-focused investment firm should tell its clients.
 ##  📂DATASOURCE
-The dataset was gotten from anonymised teaching dataset, not a licensed commercial feed.
+The dataset was gotten from an anonymised teaching dataset, not a licensed commercial feed.
 ##  🛠️TOOLS
 *   Microsoft Excel (Data cleaning, Excel Tables, PivotTables, `CORREL()`, conditional formatting, slicers, dashboard.
 ## 🎯OBJECTIVES & KEY PERFORMANCE INDICATORS
@@ -32,7 +31,7 @@ OBJECTIVES
 * **Report insights and recommendations** — state findings, confidence, and what the firm should do or tell clients.
 
 KEY PERFORMANCE INDICATORS
-* Total Profit - $33.37M | Aggregate profitability of the portfolio |
+* Total Profit - $33,365.57M | Aggregate profitability of the portfolio |
 * Total Revenue - $209.99M | Scale of the portfolio |
 * Average ESG Score - 55.30 | Central ESG performance across the 1,000 firms |
 * Average Profit Margin - 11.90% | Efficiency of turning revenue into profit |
@@ -60,7 +59,7 @@ KEY PERFORMANCE INDICATORS
 ##  📊DASHBOARD
 ![ESG and Financial performance Dashboard](https://github.com/Oyeniji/esg-and-financial-performance/blob/main/ESG%20and%20Financial%20performance%20Dashboard.png)
 
-> Click the image above to see a preview of the final dashboard. preview of the final dashboard.
+> Click the image above to see a preview of the final dashboard. 
 
 ## KEY QUESTIONS
 * Which industry has the highest total profit?
@@ -77,7 +76,7 @@ KEY PERFORMANCE INDICATORS
 **Why it matters:** a regional shock (currency, regulation, demand) hits most of the revenue base. **What it does not prove:** that other regions are unprofitable — only that they are currently small.
 * **ESG ≠ profit:** Correlations between ESG dimensions and profit are **Social 0.018, Environment 0.015, Governance −0.006** — all effectively zero.
 **Why it matters:** this is the report's headline. High ESG scores neither guarantee higher profits nor prevent financial success. ESG is **one signal among many**, not a profit predictor. **What it does not prove:** that ESG is irrelevant — correlation is not causation, and ESG may matter for risk, reputation or long-term value not captured by profit alone.
-* **Profit is volatile, not trending:** Profit stayed low and stable 2015–2020 ($938.60K down to $626.35K), **spiked to $22.5M in 2021**, crashed to **$788.34K in 2022**, stabilised at $2.13M–$1.46M (2023–24), and is forecast at **$870.76K in 2025**.
+* **Profit is volatile, not trending:** Profit stayed low and stable 2015–2020 ($938.60K down to $626.35K), **spiked to $22.5M in 2021**, crashed to **$788.34K in 2022**, stabilised at $2.13M–$1.46M (2023–24), and is at **$870.76K in 2025**.
 **Why it matters:** the 2021 spike is anomalous — budgeting on it would be dangerous. **What it does not prove:** that the spike was ESG-related; it looks like a one-off event needing investigation.
 * **Energy is the worst polluter by far:** 9.52B tonnes — 6× Utilities (1.52B) — while ranking only second in profit. Energy carries a disproportionate environmental cost for its financial return compared with Technology.
 * **Top ESG performers** The **dataset average ESG score is 55.30**, but the top performers are far above it: **Company_709 (1483.3), Company_813 (1451.5), Company_211 (1360.7), Company_252 (1348.9)** — the top ten range from 1094.8 to 1483.3.
@@ -99,13 +98,6 @@ KEY PERFORMANCE INDICATORS
 * Blanks were set to 0 and flagged; averages including filled zeros are biased downward.
 * The first-year (2015) `GrowthRate` is structurally blank — not real 0% growth.
 
-## Limitations
-* No units/currency stated — all money and environmental comparisons rest on the assumptions above.
-* Anonymised names — nothing here describes a real firm.
-* 0-fill understates averages (Zero_Flag`).
-* 2015 `GrowthRate` structurally blank.
-* ESG scores cluster at the ceiling (many at exactly 100) — may hide real differences.
-* **Correlation is not causation** — even a strong correlation would not prove ESG causes profit.
 
 ### 📫 Connect with me:
 *   **Email:** barakatooyeniji@gmail.com
