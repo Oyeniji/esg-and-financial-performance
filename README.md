@@ -32,7 +32,7 @@ OBJECTIVES
 
 KEY PERFORMANCE INDICATORS
 * Total Profit - $33,365.57M | Aggregate profitability of the portfolio |
-* Total Revenue - $209.99M | Scale of the portfolio |
+* Total Revenue - $209,989,810M | Scale of the portfolio |
 * Average ESG Score - 55.30 | Central ESG performance across the 1,000 firms |
 * Average Profit Margin - 11.90% | Efficiency of turning revenue into profit |
 * Total Carbon Emissions - 13.94B | Aggregate environmental footprint |
