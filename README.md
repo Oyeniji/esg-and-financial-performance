@@ -20,7 +20,7 @@ An Excel capstone project analysing 1,000 anonymised companies over 11 years (20
 ##  📂DATASOURCE
 The dataset was gotten from an anonymised teaching dataset, not a licensed commercial feed.
 ##  🛠️TOOLS
-*   Microsoft Excel (Data cleaning, Excel Tables, PivotTables, `CORREL()`, conditional formatting, slicers, dashboard.
+*   Microsoft Excel (Data cleaning, Excel Tables, PivotTables, `CORREL()`, conditional formatting, slicers, dashboard).
 ## 🎯OBJECTIVES & KEY PERFORMANCE INDICATORS
 OBJECTIVES
 * **Familiarise** with the dataset — describe its structure, columns, time span, and what each column can and cannot tell us.
