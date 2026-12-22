@@ -7,22 +7,15 @@
 *   ![OBJECTIVES & KEY PERFORMANCE INDICATORS](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#objectives--key-performance-indicators)
 *   ![DATA CLEANING](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#data-cleaning)
 *   ![DATA PREPROCESSING](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#%EF%B8%8Fdata-preprocessing)
-*   ![Data Cleaning log](
-*   ![Key Questions](
-*   ![DATA ANALYSIS](https://github.com/Oyeniji/customer-churn-analysis#data-analysis)
-*   ![DASHBOARD](https://github.com/Oyeniji/customer-churn-analysis#dashboard)
-*   ![KEY INSIGHTS UNCOVERED](https://github.com/Oyeniji/customer-churn-analysis#-key-insights-uncovered)
-*   ![STRATEGIC RECOMMENDATIONS](https://github.com/Oyeniji/customer-churn-analysis#-strategic-recommendations)
-*    [The Brief](#the-brief)
-* [Key Questions](#key-questions)
-* [Workbook Structure](#workbook-structure)
-* [How to Use the Dashboard](#how-to-use-the-dashboard)
-* [Key Findings](#key-findings)
-* [Recommendations](#recommendations)
-* [Assumptions](#assumptions)
-* [Limitations](#limitations)
-* [Tools Used](#tools-used)
-* [Author](#author)
+*   ![DATA ClEANING LOG](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#data-cleaning-log)
+*   ![KEY QUESTIONS](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#key-questions_)
+*   ![DATA ANALYSIS](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#data-analysis)
+*   ![DASHBOARD](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#dashboard)
+*   ![KEY FINDINGS](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#-key-findings)
+*   ![RECOMMENDATIONS](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#recommendations)
+*   ![ASSUMPTIONS](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#assumptions)
+*   ![LIMITATIONS](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#limitations)
+  
 ##  ESG-and-financial-performance OVERVIEW
 An Excel capstone project analysing 1,000 anonymised companies over 11 years (2015–2025) to test whether ESG performance predicts financial performance, and what a sustainability-focused investment firm should tell its clients.
 ##  📂DATASOURCE
@@ -31,12 +24,12 @@ The dataset was gotten from anonymised teaching dataset, not a licensed commerci
 *   Microsoft Excel (Data cleaning, Excel Tables, PivotTables, `CORREL()`, conditional formatting, slicers, dashboard.
 ## 🎯OBJECTIVES & KEY PERFORMANCE INDICATORS
 OBJECTIVES
-**Familiarise** with the dataset — describe its structure, columns, time span, and what each column can and cannot tell us.
-**Clean and prepare** the data — handle missing/inconsistent values, duplicates, extreme scores and out-of-range years; format as an Excel Table; log every change and reason.
-**Develop key questions** — turn the firm's vague request into at least five specific, answerable questions on trends, comparisons and relationships.
-**Analyse in Excel** — use PivotTables, `CORREL()` and conditional logic to answer each question.
-**Build an interactive dashboard** — KPI cards, at least five charts, and slicers/timeline that support one coherent narrative.
-**Report insights and recommendations** — state findings, confidence, and what the firm should do or tell clients.
+* **Familiarise** with the dataset — describe its structure, columns, time span, and what each column can and cannot tell us.
+* **Clean and prepare** the data — handle missing/inconsistent values, duplicates, extreme scores and out-of-range years; format as an Excel Table; log every change and reason.
+* **Develop key questions** — turn the firm's vague request into at least five specific, answerable questions on trends, comparisons and relationships.
+* **Analyse in Excel** — use PivotTables, `CORREL()` and conditional logic to answer each question.
+* **Build an interactive dashboard** — KPI cards, at least five charts, and slicers/timeline that support one coherent narrative.
+* **Report insights and recommendations** — state findings, confidence, and what the firm should do or tell clients.
 
 KEY PERFORMANCE INDICATORS
 * Total Profit - $33.37M
@@ -57,7 +50,7 @@ KEY PERFORMANCE INDICATORS
 > Click the image above to see a preview of the cleaned dataset.
 
 ## DATA CLEANING LOG
-![ESG and Financial performance Cleaning log](
+![ESG and Financial performance Cleaning log](https://github.com/Oyeniji/esg-and-financial-performance/blob/main/ESG%20and%20Financial%20Performance-cleaning%20log.png)
 
 ##  DATA ANALYSIS
 ![ESG and Financial performance Pivot table](https://github.com/Oyeniji/esg-and-financial-performance/blob/main/ESG%20%20and%20Financial%20Performance%20pivot%20table.png)
@@ -68,6 +61,14 @@ KEY PERFORMANCE INDICATORS
 ![ESG and Financial performance Dashboard](https://github.com/Oyeniji/esg-and-financial-performance/blob/main/ESG%20and%20Financial%20performance%20Dashboard.png)
 
 > Click the image above to see a preview of the final dashboard. preview of the final dashboard.
+
+## KEY QUESTIONS
+* Which industry has the highest total profit?
+* Which region generates the highest total revenue?
+* Which industry contributes most to carbon emissions?
+* How does profit change over the years?
+* Which companies show the highest ESG performance?
+* What is the relationship between ESG dimensions and profit?
 
 ## 🔍 KEY FINDINGS
 * **Technology dominates profit:** $26,182.18M — far ahead of Energy ($1,855.97M), Finance ($1,806.22M) and Healthcare ($1,379.79M). The lowest: Transportation ($167.55K), Retail ($210.26K), Utilities ($434.22K).
@@ -96,7 +97,7 @@ KEY PERFORMANCE INDICATORS
 ## Limitations
 * No units/currency stated — all money and environmental comparisons rest on the assumptions above.
 * Anonymised names — nothing here describes a real firm.
-* 0-fill understates averages (see `Filled_Zero_Flag`).
+* 0-fill understates averages (Zero_Flag`).
 * 2015 `GrowthRate` structurally blank.
 * ESG scores cluster at the ceiling (many at exactly 100) — may hide real differences.
 * **Correlation is not causation** — even a strong correlation would not prove ESG causes profit.
