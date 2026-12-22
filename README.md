@@ -1,7 +1,7 @@
 # ESG-and-Financial Performance: Insights for Investors
 
 ## 📑TABLE OF CONTENT
-*   ![Customer-churn-analysis OVERVIEW](https://github.com/Oyeniji/customer-churn-analysis#customer-churn-analysis-overview)
+*   ![ESG-and-financial-performance OVERVIEW](https://github.com/Oyeniji/esg-and-financial-performance/edit/main/README.md#esg-and-financial-performance-overview)
 *   ![DATA SOURCE](https://github.com/Oyeniji/customer-churn-analysis#datasource)
 *   ![TOOLS](https://github.com/Oyeniji/customer-churn-analysis#%EF%B8%8Ftools)
 *   ![OBJECTIVES & KEY PERFORMANCE INDICATORS](https://github.com/Oyeniji/customer-churn-analysis#objectives--key-performance-indicators)
@@ -55,6 +55,8 @@ KEY PERFORMANCE INDICATORS
 
 > Click the image above to see a preview of the cleaned dataset.
 
+## DATA CLEANING LOG
+![ESG and Financial performance Cleaning log]
 ##  DATA ANALYSIS
 ![ESG and Financial performance Pivot table](https://github.com/Oyeniji/esg-and-financial-performance/blob/main/ESG%20%20and%20Financial%20Performance%20pivot%20table.png)
 
