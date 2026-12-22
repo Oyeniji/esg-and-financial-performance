@@ -32,12 +32,12 @@ OBJECTIVES
 * **Report insights and recommendations** — state findings, confidence, and what the firm should do or tell clients.
 
 KEY PERFORMANCE INDICATORS
-* Total Profit - $33.37M
-* Total Revenue - $209.99M
-* Average ESG Score - 55.30
-* Average Profit Margin - 11.90%
-* Total Carbon Emissions - 13.94B
-* Average Growth Rate - 4.38%
+* Total Profit - $33.37M | Aggregate profitability of the portfolio |
+* Total Revenue - $209.99M | Scale of the portfolio |
+* Average ESG Score - 55.30 | Central ESG performance across the 1,000 firms |
+* Average Profit Margin - 11.90% | Efficiency of turning revenue into profit |
+* Total Carbon Emissions - 13.94B | Aggregate environmental footprint |
+* Average Growth Rate - 4.38% | Portfolio expansion |
 
 ##  🧹DATA CLEANING
 ![ESG and Financial performance Raw dataset](https://github.com/Oyeniji/esg-and-financial-performance/blob/main/ESG%20and%20Financial%20Performance-raw%20dataset.png)
@@ -71,12 +71,17 @@ KEY PERFORMANCE INDICATORS
 * What is the relationship between ESG dimensions and profit?
 
 ## 🔍 KEY FINDINGS
-* **Technology dominates profit:** $26,182.18M — far ahead of Energy ($1,855.97M), Finance ($1,806.22M) and Healthcare ($1,379.79M). The lowest: Transportation ($167.55K), Retail ($210.26K), Utilities ($434.22K).
-* **Revenue is geographically concentrated:** Latin America = $130.82M of $209.99M, vs Africa at $8.60M.
-* **ESG ≠ profit:** correlations of **0.018** (Social), **0.015** (Environment) and **−0.006** (Governance) — effectively zero.
-* **Profit is volatile, not trending:** a 2021 spike to $22.5M followed by a crash to $788.34K in 2022; 2025 forecast $870.76K.
+* **Technology dominates profit:** **Technology generates $26,182.18M in profit** — far ahead of Energy ($1,855.97M), Finance ($1,806.22M) and Healthcare ($1,379.79M). The bottom four (Consumer Goods $885.24K, Manufacturing $444.13K, Utilities $434.22K, Retail $210.26K, Transportation $167.55K) are orders of magnitude smaller.
+**Why it matters:** profit depends heavily on one sector. **What it does not prove:** that Technology is profitable *because* of ESG — its ESG score is not the driver here; scale and margin are.
+* **Revenue is geographically concentrated:** **Latin America contributes $130.82M of $209.99M revenue** (~62%), followed by Middle East ($20.14M), Asia ($16.35M), Europe ($13.82M), Oceania ($10.61M), North America ($9.63M) and Africa ($8.60M).
+**Why it matters:** a regional shock (currency, regulation, demand) hits most of the revenue base. **What it does not prove:** that other regions are unprofitable — only that they are currently small.
+* **ESG ≠ profit:** Correlations between ESG dimensions and profit are **Social 0.018, Environment 0.015, Governance −0.006** — all effectively zero.
+**Why it matters:** this is the report's headline. High ESG scores neither guarantee higher profits nor prevent financial success. ESG is **one signal among many**, not a profit predictor. **What it does not prove:** that ESG is irrelevant — correlation is not causation, and ESG may matter for risk, reputation or long-term value not captured by profit alone.
+* **Profit is volatile, not trending:** Profit stayed low and stable 2015–2020 ($938.60K down to $626.35K), **spiked to $22.5M in 2021**, crashed to **$788.34K in 2022**, stabilised at $2.13M–$1.46M (2023–24), and is forecast at **$870.76K in 2025**.
+**Why it matters:** the 2021 spike is anomalous — budgeting on it would be dangerous. **What it does not prove:** that the spike was ESG-related; it looks like a one-off event needing investigation.
 * **Energy is the worst polluter by far:** 9.52B tonnes — 6× Utilities (1.52B) — while ranking only second in profit. Energy carries a disproportionate environmental cost for its financial return compared with Technology.
-* **Top ESG performers** (Company_709 at 1483.3, Company_813 at 1451.5, Company_211 at 1360.7) sit far above the dataset average of 55.30
+* **Top ESG performers** The **dataset average ESG score is 55.30**, but the top performers are far above it: **Company_709 (1483.3), Company_813 (1451.5), Company_211 (1360.7), Company_252 (1348.9)** — the top ten range from 1094.8 to 1483.3.
+**Why it matters:** ESG is not uniform; there is a clear leader tier to benchmark against.
 
 ## Recommendations
 
